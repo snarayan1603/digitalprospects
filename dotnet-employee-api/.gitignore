@@ -1,0 +1,9 @@
+bin/
+obj/
+*.user
+*.suo
+*.sln.docstates
+.vs/
+.vscode/
+appsettings.*.json
+*.db

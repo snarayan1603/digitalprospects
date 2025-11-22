@@ -1,0 +1,256 @@
+{
+  "info": {
+    "name": "Employee API (.NET)",
+    "description": "Testing collection for .NET Employee API with CRUD operations",
+    "version": "1.0",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "1. Get All Employees",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:5001/api/employees",
+          "protocol": "https",
+          "host": ["localhost"],
+          "port": "5001",
+          "path": ["api", "employees"]
+        },
+        "description": "Retrieve all employees from the database"
+      },
+      "response": []
+    },
+    {
+      "name": "2. Create Employee",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"John Doe\",\n  \"email\": \"john.doe@example.com\",\n  \"department\": \"Engineering\",\n  \"salary\": 85000\n}"
+        },
+        "url": {
+          "raw": "https://localhost:5001/api/employees",
+          "protocol": "https",
+          "host": ["localhost"],
+          "port": "5001",
+          "path": ["api", "employees"]
+        },
+        "description": "Create a new employee with required fields"
+      },
+      "response": []
+    },
+    {
+      "name": "3. Create Employee - Jane",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Jane Smith\",\n  \"email\": \"jane.smith@example.com\",\n  \"department\": \"Marketing\",\n  \"salary\": 75000\n}"
+        },
+        "url": {
+          "raw": "https://localhost:5001/api/employees",
+          "protocol": "https",
+          "host": ["localhost"],
+          "port": "5001",
+          "path": ["api", "employees"]
+        },
+        "description": "Create another employee"
+      },
+      "response": []
+    },
+    {
+      "name": "4. Get Employee by ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:5001/api/employees/1",
+          "protocol": "https",
+          "host": ["localhost"],
+          "port": "5001",
+          "path": ["api", "employees", "1"]
+        },
+        "description": "Get a specific employee by ID (change ID as needed)"
+      },
+      "response": []
+    },
+    {
+      "name": "5. Update Employee",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"John Doe Updated\",\n  \"email\": \"john.doe.updated@example.com\",\n  \"department\": \"Senior Engineering\",\n  \"salary\": 95000\n}"
+        },
+        "url": {
+          "raw": "https://localhost:5001/api/employees/1",
+          "protocol": "https",
+          "host": ["localhost"],
+          "port": "5001",
+          "path": ["api", "employees", "1"]
+        },
+        "description": "Update an existing employee (change ID as needed)"
+      },
+      "response": []
+    },
+    {
+      "name": "6. Delete Employee",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:5001/api/employees/2",
+          "protocol": "https",
+          "host": ["localhost"],
+          "port": "5001",
+          "path": ["api", "employees", "2"]
+        },
+        "description": "Delete an employee by ID"
+      },
+      "response": []
+    },
+    {
+      "name": "❌ Validation - Duplicate Email",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Another Person\",\n  \"email\": \"john.doe@example.com\",\n  \"department\": \"HR\",\n  \"salary\": 60000\n}"
+        },
+        "url": {
+          "raw": "https://localhost:5001/api/employees",
+          "protocol": "https",
+          "host": ["localhost"],
+          "port": "5001",
+          "path": ["api", "employees"]
+        },
+        "description": "Should return 409 Conflict - email already exists"
+      },
+      "response": []
+    },
+    {
+      "name": "❌ Validation - Missing Name",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"test@example.com\",\n  \"department\": \"IT\",\n  \"salary\": 70000\n}"
+        },
+        "url": {
+          "raw": "https://localhost:5001/api/employees",
+          "protocol": "https",
+          "host": ["localhost"],
+          "port": "5001",
+          "path": ["api", "employees"]
+        },
+        "description": "Should return 400 Bad Request - name is required"
+      },
+      "response": []
+    },
+    {
+      "name": "❌ Validation - Invalid Email",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Test User\",\n  \"email\": \"not-an-email\",\n  \"department\": \"Sales\",\n  \"salary\": 65000\n}"
+        },
+        "url": {
+          "raw": "https://localhost:5001/api/employees",
+          "protocol": "https",
+          "host": ["localhost"],
+          "port": "5001",
+          "path": ["api", "employees"]
+        },
+        "description": "Should return 400 Bad Request - invalid email format"
+      },
+      "response": []
+    },
+    {
+      "name": "❌ Validation - Negative Salary",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Test User\",\n  \"email\": \"test@example.com\",\n  \"department\": \"Sales\",\n  \"salary\": -5000\n}"
+        },
+        "url": {
+          "raw": "https://localhost:5001/api/employees",
+          "protocol": "https",
+          "host": ["localhost"],
+          "port": "5001",
+          "path": ["api", "employees"]
+        },
+        "description": "Should return 400 Bad Request - salary must be positive"
+      },
+      "response": []
+    },
+    {
+      "name": "❌ 404 - Get Non-Existent Employee",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://localhost:5001/api/employees/9999",
+          "protocol": "https",
+          "host": ["localhost"],
+          "port": "5001",
+          "path": ["api", "employees", "9999"]
+        },
+        "description": "Should return 404 Not Found"
+      },
+      "response": []
+    }
+  ]
+}
