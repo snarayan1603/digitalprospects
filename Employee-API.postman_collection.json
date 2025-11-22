@@ -12,7 +12,7 @@
         "method": "GET",
         "header": [],
         "url": {
-          "raw": "https://localhost:5001/api/employees",
+          "raw": "http://localhost:5001/api/employees",
           "protocol": "https",
           "host": ["localhost"],
           "port": "5001",
@@ -38,7 +38,7 @@
           "raw": "{\n  \"name\": \"John Doe\",\n  \"email\": \"john.doe@example.com\",\n  \"department\": \"Engineering\",\n  \"salary\": 85000\n}"
         },
         "url": {
-          "raw": "https://localhost:5001/api/employees",
+          "raw": "http://localhost:5001/api/employees",
           "protocol": "https",
           "host": ["localhost"],
           "port": "5001",
@@ -64,7 +64,7 @@
           "raw": "{\n  \"name\": \"Jane Smith\",\n  \"email\": \"jane.smith@example.com\",\n  \"department\": \"Marketing\",\n  \"salary\": 75000\n}"
         },
         "url": {
-          "raw": "https://localhost:5001/api/employees",
+          "raw": "http://localhost:5001/api/employees",
           "protocol": "https",
           "host": ["localhost"],
           "port": "5001",
@@ -80,7 +80,7 @@
         "method": "GET",
         "header": [],
         "url": {
-          "raw": "https://localhost:5001/api/employees/1",
+          "raw": "http://localhost:5001/api/employees/1",
           "protocol": "https",
           "host": ["localhost"],
           "port": "5001",
@@ -106,7 +106,7 @@
           "raw": "{\n  \"name\": \"John Doe Updated\",\n  \"email\": \"john.doe.updated@example.com\",\n  \"department\": \"Senior Engineering\",\n  \"salary\": 95000\n}"
         },
         "url": {
-          "raw": "https://localhost:5001/api/employees/1",
+          "raw": "http://localhost:5001/api/employees/1",
           "protocol": "https",
           "host": ["localhost"],
           "port": "5001",
@@ -122,7 +122,7 @@
         "method": "DELETE",
         "header": [],
         "url": {
-          "raw": "https://localhost:5001/api/employees/2",
+          "raw": "http://localhost:5001/api/employees/2",
           "protocol": "https",
           "host": ["localhost"],
           "port": "5001",
@@ -148,7 +148,7 @@
           "raw": "{\n  \"name\": \"Another Person\",\n  \"email\": \"john.doe@example.com\",\n  \"department\": \"HR\",\n  \"salary\": 60000\n}"
         },
         "url": {
-          "raw": "https://localhost:5001/api/employees",
+          "raw": "http://localhost:5001/api/employees",
           "protocol": "https",
           "host": ["localhost"],
           "port": "5001",
@@ -174,7 +174,7 @@
           "raw": "{\n  \"email\": \"test@example.com\",\n  \"department\": \"IT\",\n  \"salary\": 70000\n}"
         },
         "url": {
-          "raw": "https://localhost:5001/api/employees",
+          "raw": "http://localhost:5001/api/employees",
           "protocol": "https",
           "host": ["localhost"],
           "port": "5001",
@@ -200,7 +200,7 @@
           "raw": "{\n  \"name\": \"Test User\",\n  \"email\": \"not-an-email\",\n  \"department\": \"Sales\",\n  \"salary\": 65000\n}"
         },
         "url": {
-          "raw": "https://localhost:5001/api/employees",
+          "raw": "http://localhost:5001/api/employees",
           "protocol": "https",
           "host": ["localhost"],
           "port": "5001",
@@ -226,7 +226,7 @@
           "raw": "{\n  \"name\": \"Test User\",\n  \"email\": \"test@example.com\",\n  \"department\": \"Sales\",\n  \"salary\": -5000\n}"
         },
         "url": {
-          "raw": "https://localhost:5001/api/employees",
+          "raw": "http://localhost:5001/api/employees",
           "protocol": "https",
           "host": ["localhost"],
           "port": "5001",
@@ -242,7 +242,7 @@
         "method": "GET",
         "header": [],
         "url": {
-          "raw": "https://localhost:5001/api/employees/9999",
+          "raw": "http://localhost:5001/api/employees/9999",
           "protocol": "https",
           "host": ["localhost"],
           "port": "5001",
